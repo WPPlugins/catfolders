@@ -180,8 +180,8 @@ class FolderController extends Base {
 		//TODO type must be 'attachment' for default
 		$type = Helpers::sanitize_array( $request->get_param( 'type' ) );
 
-		if ( empty( $title ) ) {
-			return new \WP_Error( 500, __( 'Folder name is not empty!', 'catfolders' ) );
+		if ( '' === trim( $title ) || '' === $parent ) {
+			return new \WP_Error( 500, __( 'Validation failed', 'catfolders' ) );
 		}
 
 		$result = FolderModel::createFolder(
@@ -197,6 +197,10 @@ class FolderController extends Base {
 	public function update_folder( \WP_REST_Request $request ) {
 		$folderId = \intval( $request->get_param( 'folderId' ) );
 		$title    = Helpers::sanitize_array( $request->get_param( 'title' ) );
+
+		if ( '' === trim( $title ) ) {
+			return new \WP_Error( 500, __( 'Validation failed', 'catfolders' ) );
+		}
 
 		FolderModel::updateFolder(
 			$folderId,

@@ -1,28 +1,28 @@
 {
   "admin.tsx": {
-    "file": "admin.f9d0670e.js",
+    "file": "admin.88126015.js",
     "src": "admin.tsx",
     "isEntry": true,
     "imports": [
-      "_SettingBanner.51929e18.js"
+      "_SettingBanner.09fcd2e9.js"
     ],
     "css": [
-      "admin.9acd5ff5.css"
+      "admin.cf1b6859.css"
     ]
   },
   "main.tsx": {
-    "file": "main.38ac33de.js",
+    "file": "main.ee67f1b4.js",
     "src": "main.tsx",
     "isEntry": true,
     "imports": [
-      "_SettingBanner.51929e18.js"
+      "_SettingBanner.09fcd2e9.js"
     ],
     "css": [
-      "main.0127834a.css"
+      "main.42e57786.css"
     ]
   },
-  "_SettingBanner.51929e18.js": {
-    "file": "SettingBanner.51929e18.js",
+  "_SettingBanner.09fcd2e9.js": {
+    "file": "SettingBanner.09fcd2e9.js",
     "css": [
       "SettingBanner.a86377c9.css"
     ]
@@ -32,11 +32,11 @@
     "src": "SettingBanner.css"
   },
   "admin.css": {
-    "file": "admin.9acd5ff5.css",
+    "file": "admin.cf1b6859.css",
     "src": "admin.css"
   },
   "main.css": {
-    "file": "main.0127834a.css",
+    "file": "main.42e57786.css",
     "src": "main.css"
   }
 }

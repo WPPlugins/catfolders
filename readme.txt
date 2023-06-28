@@ -4,7 +4,7 @@ Donate link: https://wpmediafolders.com/
 Tags: folders, media library, media folder, wordpress media library folders, wp media folders
 Requires at least: 5.2
 Tested up to: 6.1.1
-Stable tag: 1.6.1
+Stable tag: 1.8
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -128,40 +128,53 @@ Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with
 
 == Changelog ==
 
-= 2022-12-20 - Version 1.6.1 =
-- Updated: Update text-domain
+= Jun 14, 2023 - Version 1.8 =
+- Added: First folder notice
+- Added: Dashboard Widget
+- Updated: AntDesign v5
+- Improved: Optimise Tree render
+- Improved: Disable bulk select after moving files
+- Improved: Replace ‘…Loading’ to Spinner
+- Fixed: Prevent detach attachment when moving file in All Categorized Folder
+- Fixed: Prevent create sub-folder in context menu
+- Fixed: Prevent create empty folder name
 
-= 2022-12-06 - Version 1.6 =
-- Added: Support MLA Assistant
-- Added: Properties in the right-click menu 
-- Added: Pot file for translation
-- Fixed: Bugs
+= Jan 13, 2023 - Version 1.7 =
+- Added: Folder permissions
+- Added: Search bar
+- Improved: Layout, UI and CSS
+- Improved: Performance
+- Improved: Translation
+- Improved: Context menu
+- Changed: Text domain from 'catf' into 'catfolders'
+- Updated: Pot file
 
-= 2022-09-26 – Version 1.5 =
+= Dec 17, 2022 - Version 1.6.1 =
+- Added: German translation
+
+= Dec 5, 2022 - Version 1.6 =
+- Added: Translation ready
+
+= Sep 26, 2022 - Version 1.5 =
 - Added: Support WPML, Polylang
 - Added: Right-click menu
+- Fixed: Startup folder in modal
 - Fixed: Some bugs
 
-= 2022-09-16 – Version 1.4 =
+= Sep 16, 2022 - Version 1.4 =
 - Fixed: Delete folder in modal
+- Fixed: Upload file in modal
 - Fixed: Small bugs
 
-= 2022-09-12 – Version 1.3 =
-- Fixed: Upload file in modal
+= Sep 12, 2022 - Version 1.3 =
+- Fixed: License activation
 
-= 2022-09-09 – Version 1.2 =
+= Sep 9, 2022 - Version 1.2 =
 - Added: Auto update
-- Fixed: UI
+- Fixed: UI 
 
-= 1.1 =
-Oct 26, 2022
-- Added: Import folders from MLA Categories
-- Fixed: Unexpected output when active plugin
+= Aug 30, 2022 - Version 1.1 =
+- Added: Support page builders
 
-= 1.0 =
-Oct 8, 2022
-* Initial Release
-
-== Upgrade Notice ==
-= 1.0 =
-* Initial Release
+= Aug 20, 2022 - Version 1.0 =
+Initial Release

@@ -239,8 +239,20 @@ class FolderModel extends DataModel {
 		}
 
 		return $res;
-
 	}
+
+	public static function getFolderCount() {
+		return self::builder()
+			->select( 'COUNT(id)' )
+			->from( self::TABLE )
+			->where(
+				array(
+					'created_by' => apply_filters( 'catf_folder_created_by', 0 ),
+				)
+			)
+			->value();
+	}
+
 	public static function get_folders_counter( $format = false ) {
 		$catf_table       = self::TABLE;
 		$catf_posts_table = self::TABLE_RELATIONSHIP;

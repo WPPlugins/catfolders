@@ -84,9 +84,9 @@ class ImportController {
 		foreach ( $this->plugins_to_import as $key => $plugin ) {
 			$has_import = get_option( $this->get_prefix_option( $key, 'success_import' ) );
 
-			$counter = $has_import ? -1 : $this->get_folder_counter( $key );
-			if ( \intval( $counter ) > 0 || -1 === $counter ) {
-				$this->plugins_to_import[ $key ]['folder_counter'] = \intval( $counter );
+			$counter = $this->get_folder_counter( $key );
+			if ( \intval( $counter ) > 0 ) {
+				$this->plugins_to_import[ $key ]['folder_counter'] = $has_import ? -1 : \intval( $counter );
 				$this->plugins_to_import[ $key ]['prefix']         = $key;
 				array_push( $plugin_can_import, $this->plugins_to_import[ $key ] );
 			}

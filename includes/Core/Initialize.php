@@ -9,6 +9,8 @@ class Initialize {
 		new \CatFolders\I18n();
 
 		new \CatFolders\Backend\SettingsPage();
+		new \CatFolders\Backend\DashboardWidget();
+		new \CatFolders\Backend\Notices();
 		\CatFolders\Backend\Enqueue::instance();
 
 		new \CatFolders\Internals\WPMedia();
