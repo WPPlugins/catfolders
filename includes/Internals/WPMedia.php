@@ -10,6 +10,13 @@ use CatFolders\Core\Base;
 class WPMedia extends Base {
 	public function __construct() {
 		parent::initialize();
+
+		$this->loadModules(
+			array(
+				'MediaMeta',
+			)
+		);
+
 		add_filter( 'media_library_infinite_scrolling', '__return_true' );
 		add_filter( 'ajax_query_attachments_args', array( $this, 'ajaxQueryAttachmentsArgs' ), 20 );
 		add_filter( 'mla_media_modal_query_final_terms', array( $this, 'ajaxQueryAttachmentsArgs' ), 20 );
@@ -30,10 +37,17 @@ class WPMedia extends Base {
 		return $query;
 	}
 
+	public function loadModules( $modules ) {
+		foreach ( $modules as $module ) {
+			$module_class = __NAMESPACE__ . "\\Modules\\{$module}";
+			$module_obj   = $module_class::instance();
+		}
+	}
+
 	public function preUploadUi() {
 		?>
 <div class="catf-upload-inline">
-	<label for="catf"><?php esc_html_e( 'Choose folder: ', 'catf' ); ?></label>
+	<label for="catf"><?php esc_html_e( 'Choose folder: ', 'catfolders' ); ?></label>
 	<div id="catf-folder-selector" class="catf-folder-selector" name="catf"></div>
 </div>
 		<?php

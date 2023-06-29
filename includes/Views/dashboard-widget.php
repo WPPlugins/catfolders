@@ -5,7 +5,7 @@ use CatFolders\Models\FolderModel;
 defined( 'ABSPATH' ) || exit;
 
 $option                  = OptionModel::get_option();
-$totalAttachment         = FolderModel::get_all_counter();
+$totalAttachment         = intval( FolderModel::get_all_counter() );
 $assignAttachmentCounter = FolderModel::get_folders_counter();
 $countFolder             = FolderModel::getFolderCount();
 
@@ -14,7 +14,7 @@ $totalAssignedAttachment = 0;
 if ( ! is_null( $assignAttachmentCounter ) ) {
 	$totalAssignedAttachment = array_reduce(
 		$assignAttachmentCounter,
-		function( $total, $item ) {
+		function ( $total, $item ) {
 			$total += intval( $item->counter );
 			return $total;
 		},
@@ -22,7 +22,7 @@ if ( ! is_null( $assignAttachmentCounter ) ) {
 	);
 }
 
-$percent = round( intval( $totalAssignedAttachment ) / intval( $totalAttachment ) * 100 );
+$percent = $totalAttachment > 0 ? round( $totalAssignedAttachment / $totalAttachment * 100 ) : 0;
 
 $folderMode = ( '1' === $option['userrestriction'] ) ? __( 'Personal Folders', 'catfolders' ) : __( 'Common Folders', 'catfolders' );
 
@@ -58,11 +58,11 @@ $folderMode = ( '1' === $option['userrestriction'] ) ? __( 'Personal Folders', '
 	<a href="<?php echo esc_url( admin_url( '/upload.php' ) ); ?>" class="button button-primary"><?php esc_html_e( 'Get Organized', 'catfolders' ); ?></a>
 </div>
 <div class="catf-overview-footer">
-	<a href="https://wpmediafolders.com/documentation/#changelog" target="_blank" rel="noopener noreferrer" class="catf-changelog"><?php esc_html_e( 'Changelog', 'catfolders' ); ?> <span aria-hidden="true" class="dashicons dashicons-external"></span></a>
+	<a href="https://wpmediafolders.com/docs/support/changelogs/" target="_blank" rel="noopener noreferrer" class="catf-changelog"><?php esc_html_e( 'Changelog', 'catfolders' ); ?> <span aria-hidden="true" class="dashicons dashicons-external"></span></a>
 	|
-	<a href="<?php echo esc_url( admin_url( 'admin.php?page=cat_folders' ) ); ?>" target="_blank" class="catf-support"><?php esc_html_e( 'Support', 'catfolders' ); ?> <span aria-hidden="true" class="dashicons dashicons-external"></span></a>
+	<a href="https://wpmediafolders.com/contact/" target="_blank" class="catf-support"><?php esc_html_e( 'Support', 'catfolders' ); ?> <span aria-hidden="true" class="dashicons dashicons-external"></span></a>
 	|
-	<a href="https://wpmediafolders.com/my-account/" target="_blank" rel="noopener noreferrer" class="catf-gopro"><?php esc_html_e( 'Go Pro', 'catfolders' ); ?> <span aria-hidden="true" class="dashicons dashicons-external"></span></a>
+	<a href="https://wpmediafolders.com/?utm_source=catfolders-lite&utm_medium=dashboard" target="_blank" rel="noopener noreferrer" class="catf-gopro"><?php esc_html_e( 'Go Pro', 'catfolders' ); ?> <span aria-hidden="true" class="dashicons dashicons-external"></span></a>
 </div>
 
 <style>

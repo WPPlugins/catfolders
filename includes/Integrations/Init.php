@@ -9,7 +9,7 @@ class Init {
 	public function registerClasses() {
 		$classes = array(
 			'PageBuilders',
-			'MediaLibraryAssistant'
+			'MediaLibraryAssistant',
 		);
 
 		foreach ( $classes as $class ) {

@@ -25,6 +25,20 @@ class Vite {
 			10,
 			3
 		);
+
+		add_filter(
+			'script_loader_src',
+			function( $src, $handle ) {
+				if ( str_contains( $handle, 'module/catfolders/vite' ) && strpos( $src, '?ver=' ) ) {
+					return remove_query_arg( 'ver', $src );
+				}
+
+				return $src;
+			},
+			10,
+			2
+		);
+
 	}
 
 	public static function enqueuePreload( $script ) {
@@ -43,6 +57,10 @@ class Vite {
 
 		if ( ! $url ) {
 			return '';
+		}
+
+		if ( CATF_IS_DEVELOPMENT ) {
+			wp_enqueue_script( 'module/catfolders/vite', 'https://localhost:3000/@vite/client', array(), CATF_VERSION, false );
 		}
 
 		wp_register_script( "module/catfolders/$entry", $url, false, true, true );

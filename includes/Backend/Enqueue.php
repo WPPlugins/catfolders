@@ -63,6 +63,7 @@ class Enqueue extends Base {
 				'settings'    => $this->userSettings,
 				'pluginUrl'   => CATF_PLUGIN_URL,
 				'i18n'        => apply_filters( 'catf_i18n', I18n::getTranslation() ),
+				'adminUrl'    => get_admin_url(),
 			)
 		);
 	}

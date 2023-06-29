@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: CatFolders Lite - WP Media Folders\n"
-"POT-Creation-Date: 2023-06-13 16:07+0700\n"
+"POT-Creation-Date: 2023-06-28 14:13+0700\n"
 "PO-Revision-Date: 2022-12-05 10:18+0700\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"X-Generator: Poedit 3.3.1\n"
+"X-Generator: Poedit 3.3.2\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: catfolders.php\n"
@@ -29,6 +29,8 @@ msgstr ""
 "X-Poedit-SearchPathExcluded-7: log.xml\n"
 "X-Poedit-SearchPathExcluded-8: phpcs.xml\n"
 "X-Poedit-SearchPathExcluded-9: composer.json\n"
+"X-Poedit-SearchPathExcluded-10: tools\n"
+"X-Poedit-SearchPathExcluded-11: includes/Blocks\n"
 
 #: includes/Backend/DashboardWidget.php:15
 msgid "CatFolders Overview"
@@ -43,155 +45,167 @@ msgstr ""
 msgid "Docs"
 msgstr ""
 
-#: includes/Backend/SettingsPage.php:62 includes/I18n.php:128
+#: includes/Backend/SettingsPage.php:62 includes/I18n.php:132
 #: includes/Views/dashboard-widget.php:63
 msgid "Support"
 msgstr ""
 
-#: includes/Backend/SettingsPage.php:80 includes/I18n.php:47
-#: includes/I18n.php:54
+#: includes/Backend/SettingsPage.php:80 includes/I18n.php:46
+#: includes/I18n.php:53
 msgid "Settings"
 msgstr ""
 
-#: includes/I18n.php:28
+#: includes/I18n.php:25
 msgid "Loading..."
 msgstr ""
 
-#: includes/I18n.php:29
+#: includes/I18n.php:26
 msgid "Moved successfully!"
 msgstr ""
 
-#: includes/I18n.php:30
+#: includes/I18n.php:27
 msgid "Something went wrong! Please try again!"
 msgstr ""
 
-#: includes/I18n.php:31
+#: includes/I18n.php:28
 msgid "All Files"
 msgstr ""
 
-#: includes/I18n.php:32 includes/Integrations/MediaLibraryAssistant.php:49
-#: includes/Internals/WPMedia.php:104
+#: includes/I18n.php:29 includes/Integrations/MediaLibraryAssistant.php:49
+#: includes/Internals/WPMedia.php:118
 msgid "Uncategorized"
 msgstr ""
 
-#: includes/I18n.php:33
+#: includes/I18n.php:30
 msgid "Default"
 msgstr ""
 
-#: includes/I18n.php:34
+#: includes/I18n.php:31
 msgid "Name Ascending"
 msgstr ""
 
-#: includes/I18n.php:35
+#: includes/I18n.php:32
 msgid "Name Descending"
 msgstr ""
 
-#: includes/I18n.php:36
+#: includes/I18n.php:33
+msgid "Size Ascending"
+msgstr ""
+
+#: includes/I18n.php:34
+msgid "Size Descending"
+msgstr ""
+
+#: includes/I18n.php:35
 msgid "Enter folder name"
 msgstr ""
 
-#: includes/I18n.php:37
+#: includes/I18n.php:36
 msgid "Date Ascending"
 msgstr ""
 
-#: includes/I18n.php:38
+#: includes/I18n.php:37
 msgid "Date Descending"
 msgstr ""
 
-#: includes/I18n.php:39
+#: includes/I18n.php:38
 msgid "Modified Ascending"
 msgstr ""
 
-#: includes/I18n.php:40
+#: includes/I18n.php:39
 msgid "Modified Descending"
 msgstr ""
 
-#: includes/I18n.php:41
+#: includes/I18n.php:40
 msgid "Author Ascending"
 msgstr ""
 
-#: includes/I18n.php:42
+#: includes/I18n.php:41
 msgid "Author Descending"
 msgstr ""
 
-#: includes/I18n.php:43
+#: includes/I18n.php:42
 msgid "Title Ascending"
 msgstr ""
 
-#: includes/I18n.php:44
+#: includes/I18n.php:43
 msgid "Title Descending"
 msgstr ""
 
-#: includes/I18n.php:45
+#: includes/I18n.php:44
 msgid "Saving progress..."
 msgstr ""
 
-#: includes/I18n.php:46
+#: includes/I18n.php:45
 msgid "Setting Saved!"
 msgstr ""
 
-#: includes/I18n.php:48
+#: includes/I18n.php:47
 msgid "Previous folder selected"
 msgstr ""
 
-#: includes/I18n.php:49
+#: includes/I18n.php:48
 msgid "Ascending"
 msgstr ""
 
-#: includes/I18n.php:50
+#: includes/I18n.php:49
 msgid "Descending"
 msgstr ""
 
-#: includes/I18n.php:51
+#: includes/I18n.php:50
 msgid "Saved successfully!"
 msgstr ""
 
-#: includes/I18n.php:52
+#: includes/I18n.php:51
 msgid "Something went wrong!"
 msgstr ""
 
-#: includes/I18n.php:53
+#: includes/I18n.php:52
 msgid "User Restriction"
 msgstr ""
 
-#: includes/I18n.php:55
+#: includes/I18n.php:54
 msgid "License"
 msgstr ""
 
-#: includes/I18n.php:56
+#: includes/I18n.php:55
 msgid "Import"
 msgstr ""
 
-#: includes/I18n.php:57
+#: includes/I18n.php:56
 msgid "Successfully!"
 msgstr ""
 
-#: includes/I18n.php:58
+#: includes/I18n.php:57
 msgid "Backup and Restore"
 msgstr ""
 
-#: includes/I18n.php:59
+#: includes/I18n.php:58
 msgid "Export"
 msgstr ""
 
-#: includes/I18n.php:60
+#: includes/I18n.php:59
 msgid "Export Now"
 msgstr ""
 
-#: includes/I18n.php:61
+#: includes/I18n.php:60
 msgid "Download CSV"
 msgstr ""
 
-#: includes/I18n.php:62
+#: includes/I18n.php:61
 msgid "Clear all data"
 msgstr ""
 
-#: includes/I18n.php:63
+#: includes/I18n.php:62
 msgid "Clear now"
 msgstr ""
 
-#: includes/I18n.php:64
+#: includes/I18n.php:63
 msgid "Import From Other Plugins"
+msgstr ""
+
+#: includes/I18n.php:64
+msgid "Import from other plugins"
 msgstr ""
 
 #: includes/I18n.php:65
@@ -261,334 +275,403 @@ msgid "By Date"
 msgstr ""
 
 #: includes/I18n.php:81
-msgid "Sort Files"
+msgid "By Size"
 msgstr ""
 
 #: includes/I18n.php:82
-msgid "By Name"
+msgid "Sort Files"
 msgstr ""
 
 #: includes/I18n.php:83
-msgid "Bulk Select"
+msgid "By Name"
 msgstr ""
 
 #: includes/I18n.php:84
+msgid "Bulk Select"
+msgstr ""
+
+#: includes/I18n.php:85
 msgid "Uploaded"
 msgstr ""
 
-#: includes/I18n.php:85 includes/Integrations/MediaLibraryAssistant.php:45
-#: includes/Internals/WPMedia.php:100
+#: includes/I18n.php:86 includes/Integrations/MediaLibraryAssistant.php:45
+#: includes/Internals/WPMedia.php:114
 msgid "All Folders"
 msgstr ""
 
-#: includes/I18n.php:86
-#, php-format
-msgid "View our document <a href=\"%s\" target=\"_blank\">here</a>"
-msgstr ""
-
 #: includes/I18n.php:87
-msgid "Users will only be able to access their folders and media."
+#, php-format
+msgid "<a href=\"%s\" target=\"_blank\">Learn more</a>"
 msgstr ""
 
 #: includes/I18n.php:88
+msgid "Users will only be able to access their folders and media."
+msgstr ""
+
+#: includes/I18n.php:89
 #, php-format
 msgid "Welcome To <a href=\"%s\" target=\"_blank\">CatFolders</a>"
 msgstr ""
 
-#: includes/I18n.php:89
+#: includes/I18n.php:90
 msgid "The current folder structure will be exported."
 msgstr ""
 
-#: includes/I18n.php:90
+#: includes/I18n.php:91
 #, php-format
 msgid "More Plugins To Import? <a href=\"%s\" target=\"_blank\">Send Us!</a>"
 msgstr ""
 
-#: includes/I18n.php:91
+#: includes/I18n.php:92
 msgid "Your license key provides access to updates and support."
 msgstr ""
 
-#: includes/I18n.php:92
+#: includes/I18n.php:93
 msgid "Deactivate Key"
 msgstr ""
 
-#: includes/I18n.php:93
+#: includes/I18n.php:94
 msgid "Your license is activated."
 msgstr ""
 
-#: includes/I18n.php:94
+#: includes/I18n.php:95
 msgid "Choose CSV file to import."
 msgstr ""
 
-#: includes/I18n.php:95
+#: includes/I18n.php:96
 msgid "No media"
 msgstr ""
 
-#: includes/I18n.php:96
+#: includes/I18n.php:97
 msgid "Move"
 msgstr ""
 
-#: includes/I18n.php:97
+#: includes/I18n.php:98
 msgid "item"
 msgstr ""
 
-#: includes/I18n.php:98
+#: includes/I18n.php:99
 msgid "items"
 msgstr ""
 
-#: includes/I18n.php:99
+#: includes/I18n.php:100
 msgid "New Folder"
 msgstr ""
 
-#: includes/I18n.php:100
+#: includes/I18n.php:101
 msgid "Rename"
 msgstr ""
 
-#: includes/I18n.php:101
+#: includes/I18n.php:102
 msgid "Delete"
 msgstr ""
 
-#: includes/I18n.php:102
+#: includes/I18n.php:103
 msgid "Unlock new features"
 msgstr ""
 
-#: includes/I18n.php:103
+#: includes/I18n.php:104
 msgid ""
 "Browse media files of your full folder structure in the CatFolders drag-and-"
 "drop interface."
 msgstr ""
 
-#: includes/I18n.php:104
+#: includes/I18n.php:105
 msgid "Get CatFolders"
 msgstr ""
 
-#: includes/I18n.php:105 includes/Views/dashboard-widget.php:65
+#: includes/I18n.php:106 includes/Views/dashboard-widget.php:65
 msgid "Go Pro"
 msgstr ""
 
-#: includes/I18n.php:106
+#: includes/I18n.php:107
 msgid "Get CatFolders Pro"
 msgstr ""
 
-#: includes/I18n.php:107
+#: includes/I18n.php:108
 msgid "Unlock full features and premium support"
 msgstr ""
 
-#: includes/I18n.php:108
+#: includes/I18n.php:109
 msgid "Want subfolders?"
 msgstr ""
 
-#: includes/I18n.php:109
+#: includes/I18n.php:110
 msgid "Sort Files (PRO)"
 msgstr ""
 
-#: includes/I18n.php:110
+#: includes/I18n.php:111
 msgid "Sort Folders (PRO)"
 msgstr ""
 
-#: includes/I18n.php:111
+#: includes/I18n.php:112
 msgid "Buy Now"
 msgstr ""
 
-#: includes/I18n.php:112
+#: includes/I18n.php:113
 msgid "Lite"
 msgstr ""
 
-#: includes/I18n.php:113
+#: includes/I18n.php:114
 msgid "Properties"
 msgstr ""
 
-#: includes/I18n.php:114
+#: includes/I18n.php:115
 msgid "Save"
 msgstr ""
 
-#: includes/I18n.php:115
+#: includes/I18n.php:116
 msgid "Cancel"
 msgstr ""
 
-#: includes/I18n.php:116
+#: includes/I18n.php:117
 msgid "Folders"
 msgstr ""
 
-#: includes/I18n.php:117
+#: includes/I18n.php:118
 msgid "Verify"
 msgstr ""
 
-#: includes/I18n.php:118
+#: includes/I18n.php:119
 msgid "Type"
 msgstr ""
 
-#: includes/I18n.php:119
+#: includes/I18n.php:120
 msgid "Total Items"
 msgstr ""
 
-#: includes/I18n.php:120
+#: includes/I18n.php:121
 msgid "Total Children"
 msgstr ""
 
-#: includes/I18n.php:121
+#: includes/I18n.php:122
 msgid "Author"
 msgstr ""
 
-#: includes/I18n.php:122
+#: includes/I18n.php:123
 msgid "Create Subfolders"
 msgstr ""
 
-#: includes/I18n.php:123
+#: includes/I18n.php:124
 msgid "Advanced Sort Options"
 msgstr ""
 
-#: includes/I18n.php:124
+#: includes/I18n.php:125
 msgid "File Count"
 msgstr ""
 
-#: includes/I18n.php:125
+#: includes/I18n.php:126
 msgid "Page Builders"
 msgstr ""
 
-#: includes/I18n.php:126
+#: includes/I18n.php:127
 msgid "Auto Update"
 msgstr ""
 
-#: includes/I18n.php:127
+#: includes/I18n.php:128
 msgid "VIP Support"
 msgstr ""
 
-#: includes/I18n.php:129 includes/I18n.php:156
+#: includes/I18n.php:129
+msgid "Permission"
+msgstr ""
+
+#: includes/I18n.php:130
+msgid "Folder Access"
+msgstr ""
+
+#: includes/I18n.php:131 includes/I18n.php:159
+msgid "Tools"
+msgstr ""
+
+#: includes/I18n.php:133 includes/I18n.php:160
 msgid "Media Folder Access"
 msgstr ""
 
-#: includes/I18n.php:130 includes/I18n.php:157
+#: includes/I18n.php:134 includes/I18n.php:161
 msgid "User-Based Folders"
 msgstr ""
 
-#: includes/I18n.php:131 includes/I18n.php:158
+#: includes/I18n.php:135 includes/I18n.php:162
 msgid "Folders are common folders, created by \"All Accounts\"."
 msgstr ""
 
-#: includes/I18n.php:132 includes/I18n.php:159
+#: includes/I18n.php:136 includes/I18n.php:163
 msgid ""
 "Folders are personal folders. The users can only access their own folder "
 "structure."
 msgstr ""
 
-#: includes/I18n.php:133 includes/I18n.php:160
+#: includes/I18n.php:137 includes/I18n.php:164
 msgid "Folder Permissions"
 msgstr ""
 
-#: includes/I18n.php:134 includes/I18n.php:161
+#: includes/I18n.php:138 includes/I18n.php:165
 msgid ""
 "Assign permissions to each user role based on the selected folder mode."
 msgstr ""
 
-#: includes/I18n.php:135
+#: includes/I18n.php:139
 msgid "CatFolders - WP Media Folders"
 msgstr ""
 
-#: includes/I18n.php:136
+#: includes/I18n.php:140
 msgid "Expiration Date:"
 msgstr ""
 
-#: includes/I18n.php:137
+#: includes/I18n.php:141
 msgid "Your license is expired!"
 msgstr ""
 
-#: includes/I18n.php:138
+#: includes/I18n.php:142
 msgid "Renew Now!"
 msgstr ""
 
-#: includes/I18n.php:139
+#: includes/I18n.php:143
 msgid "Need more licenses?"
 msgstr ""
 
-#: includes/I18n.php:140
+#: includes/I18n.php:144
 msgid "Expired"
 msgstr ""
 
-#: includes/I18n.php:141
+#: includes/I18n.php:145
 msgid "Upgrade to unlimited"
 msgstr ""
 
-#: includes/I18n.php:142
+#: includes/I18n.php:146
 msgid "Your license key:"
 msgstr ""
 
-#: includes/I18n.php:143
+#: includes/I18n.php:147
 msgid "Update"
 msgstr ""
 
-#: includes/I18n.php:144
+#: includes/I18n.php:148
 msgid ""
 "License key for CatFolders - WP Media Folders is not entered. Please enter "
 "a valid license key, or you can"
 msgstr ""
 
-#: includes/I18n.php:145
+#: includes/I18n.php:149
 msgid "get it from our website"
 msgstr ""
 
-#: includes/I18n.php:146
+#: includes/I18n.php:150
 msgid "Getting started"
 msgstr ""
 
-#: includes/I18n.php:147
+#: includes/I18n.php:151
 msgid "Enter license key"
 msgstr ""
 
-#: includes/I18n.php:148
+#: includes/I18n.php:152
 msgid "Need help?"
 msgstr ""
 
-#: includes/I18n.php:149
+#: includes/I18n.php:153
 msgid "Create a support topic"
 msgstr ""
 
-#: includes/I18n.php:150
+#: includes/I18n.php:154
 msgid "Chat with us"
 msgstr ""
 
-#: includes/I18n.php:151
+#: includes/I18n.php:155
 msgid "Love CatFolders?"
 msgstr ""
 
-#: includes/I18n.php:152
+#: includes/I18n.php:156
 msgid "Write us a glowing review"
 msgstr ""
 
-#: includes/I18n.php:153
+#: includes/I18n.php:157
 msgid "Send us your ideas"
 msgstr ""
 
-#: includes/I18n.php:154
+#: includes/I18n.php:158
 msgid "to make it work even better for you"
 msgstr ""
 
-#: includes/I18n.php:155
-msgid "Tools"
+#: includes/I18n.php:166
+msgid "Gallery Setting"
 msgstr ""
 
-#: includes/Internals/WPMedia.php:36
+#: includes/I18n.php:167
+msgid "Layout Display"
+msgstr ""
+
+#: includes/I18n.php:168
+msgid "Columns"
+msgstr ""
+
+#: includes/I18n.php:169
+msgid "Display Caption"
+msgstr ""
+
+#: includes/I18n.php:170
+msgid "Please choose folder in the block settings."
+msgstr ""
+
+#: includes/I18n.php:171
+msgid "This folder has no images, please choose another one."
+msgstr ""
+
+#: includes/I18n.php:172
+msgid "Oops, you don't have any folder."
+msgstr ""
+
+#: includes/I18n.php:173
+msgid "Create your first folder"
+msgstr ""
+
+#: includes/I18n.php:174
+msgid "Attachment Size"
+msgstr ""
+
+#: includes/I18n.php:175
+msgid "Generate"
+msgstr ""
+
+#: includes/I18n.php:176
+msgid "Click to generate attachment size"
+msgstr ""
+
+#: includes/I18n.php:177
+msgid "You are editing another folder! Please complete the task first!"
+msgstr ""
+
+#: includes/Internals/Modules/MediaMeta.php:21
+msgid "File Size"
+msgstr ""
+
+#: includes/Internals/WPMedia.php:50
 msgid "Choose folder: "
 msgstr ""
 
 #: includes/Rest/Controllers/FolderController.php:184
-#: includes/Rest/Controllers/FolderController.php:202
+#: includes/Rest/Controllers/FolderController.php:207
 msgid "Validation failed"
 msgstr ""
 
-#: includes/Rest/Controllers/FolderController.php:215
+#: includes/Rest/Controllers/FolderController.php:188
+#: includes/Rest/Controllers/FolderController.php:211
+msgid "A folder with this name already exists. Please choose another one."
+msgstr ""
+
+#: includes/Rest/Controllers/FolderController.php:224
 msgid "Something is wrong! Please try again"
 msgstr ""
 
-#: includes/Rest/Controllers/FolderController.php:269
+#: includes/Rest/Controllers/FolderController.php:278
 msgid "All Accounts"
 msgstr ""
 
-#: includes/Rest/Controllers/FolderController.php:272
+#: includes/Rest/Controllers/FolderController.php:281
 msgid "Invalid user request!"
 msgstr ""
 
-#: includes/Rest/Controllers/FolderController.php:290
+#: includes/Rest/Controllers/FolderController.php:299
 msgid "Folder doesn't exist!"
 msgstr ""
 

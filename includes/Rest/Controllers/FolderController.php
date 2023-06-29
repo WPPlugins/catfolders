@@ -184,6 +184,10 @@ class FolderController extends Base {
 			return new \WP_Error( 500, __( 'Validation failed', 'catfolders' ) );
 		}
 
+		if ( FolderModel::isExistingFolderName( 0, $title, $parent ) ) {
+			return new \WP_Error( 500, __( 'A folder with this name already exists. Please choose another one.', 'catfolders' ) );
+		}
+
 		$result = FolderModel::createFolder(
 			array(
 				'title'  => $title,
@@ -196,10 +200,15 @@ class FolderController extends Base {
 
 	public function update_folder( \WP_REST_Request $request ) {
 		$folderId = \intval( $request->get_param( 'folderId' ) );
+		$parent   = \intval( $request->get_param( 'parent' ) );
 		$title    = Helpers::sanitize_array( $request->get_param( 'title' ) );
 
 		if ( '' === trim( $title ) ) {
 			return new \WP_Error( 500, __( 'Validation failed', 'catfolders' ) );
+		}
+
+		if ( FolderModel::isExistingFolderName( $folderId, $title, $parent ) ) {
+			return new \WP_Error( 500, __( 'A folder with this name already exists. Please choose another one.', 'catfolders' ) );
 		}
 
 		FolderModel::updateFolder(

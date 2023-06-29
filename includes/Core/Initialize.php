@@ -18,5 +18,7 @@ class Initialize {
 
 		new \CatFolders\Integrations\Init();
 		new \CatFolders\Rest\Init();
+
+		\CatFolders\Blocks\GalleryBlock::instance();
 	}
 }

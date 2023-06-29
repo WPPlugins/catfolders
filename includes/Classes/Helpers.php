@@ -56,4 +56,18 @@ class Helpers {
 			return intval( $var );
 		}
 	}
+
+	public static function get_bytes( $post_id ) {
+		$bytes = '';
+		$meta  = wp_get_attachment_metadata( $post_id );
+		if ( isset( $meta['filesize'] ) ) {
+			$bytes = $meta['filesize'];
+		} else {
+			$attached_file = get_attached_file( $post_id );
+			if ( file_exists( $attached_file ) ) {
+				$bytes = \wp_filesize( $attached_file );
+			}
+		}
+		return $bytes;
+	}
 }

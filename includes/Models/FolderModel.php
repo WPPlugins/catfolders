@@ -531,4 +531,30 @@ class FolderModel extends DataModel {
 		);
 		return $query->get( ARRAY_A );
 	}
+
+	/**
+	 * Static function isExistingFolderName
+	 *
+	 * @param  mixed $folderId if $folderId = 0, it would be created a new folder, else it would be update an exist folder
+	 * @param  mixed $title
+	 * @param  mixed $parent
+	 * @return void
+	 */
+	public static function isExistingFolderName( $folderId, $title, $parent ) {
+		$isExist = self::builder()
+			->from( self::TABLE )
+			->where(
+				array(
+					'title'  => $title,
+					'parent' => intval( $parent ),
+					'id'     => array(
+						'operator' => '<>',
+						'value'    => $folderId,
+					),
+				)
+			)
+			->value();
+
+		return is_null( $isExist ) ? false : true;
+	}
 }

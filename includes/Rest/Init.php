@@ -12,6 +12,8 @@ class Init {
 			'ExportController',
 			'ImportController',
 			'SettingController',
+			'BlockController',
+			'MetaController',
 		);
 
 		foreach ( $controllers as $controller ) {

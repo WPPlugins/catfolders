@@ -3,8 +3,8 @@ Contributors: CatFolders
 Donate link: https://wpmediafolders.com/ 
 Tags: folders, media library, media folder, wordpress media library folders, wp media folders
 Requires at least: 5.2
-Tested up to: 6.1.1
-Stable tag: 1.8
+Tested up to: 6.2.2
+Stable tag: 1.9
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -127,6 +127,11 @@ Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with
 4. Filter media files in your library from the page/post/product editor
 
 == Changelog ==
+
+= Jun 28, 2023 - Version 1.9 =
+- Added: Block for image gallery (Gutenberg)
+- Added: Generate attachment size
+- Fixed: Some bugs
 
 = Jun 14, 2023 - Version 1.8 =
 - Added: First folder notice

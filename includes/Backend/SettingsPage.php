@@ -58,7 +58,7 @@ class SettingsPage extends Base {
 		if ( strpos( $file, 'catfolders.php' ) !== false ) {
 
 			$new_links = array(
-				'doc'     => '<a href="https://wpmediafolders.com/documentation/" rel="noopener noreferrer" target="_blank">' . __( 'Docs', 'catfolders' ) . '</a>',
+				'doc'     => '<a href="https://wpmediafolders.com/docs/catfolders/introduction/" rel="noopener noreferrer" target="_blank">' . __( 'Docs', 'catfolders' ) . '</a>',
 				'support' => '<a href="https://wpmediafolders.com/contact/" rel="noopener noreferrer" target="_blank">' . __( 'Support', 'catfolders' ) . '</a>',
 			);
 
