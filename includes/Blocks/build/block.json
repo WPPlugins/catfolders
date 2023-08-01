@@ -1,7 +1,7 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "create-block/catfolders",
+  "name": "catfolders/image-gallery",
   "version": "0.1.0",
   "title": "CatFolders Gallery",
   "category": "media",
@@ -27,6 +27,5 @@
   },
   "textdomain": "catfolders",
   "editorScript": "file:./index.js",
-  "editorStyle": "file:./index.css",
-  "style": "file:./style-index.css"
+  "editorStyle": "file:./index.css"
 }

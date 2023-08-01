@@ -21,6 +21,8 @@ class GalleryBlock {
 			return '';
 		}
 
+		wp_enqueue_style( $this->script_handle, CATF_PLUGIN_URL . 'includes/Blocks/build/style-index.css', array(), CATF_VERSION );
+
 		return $this->generate_html( $attributes );
 	}
 
@@ -89,7 +91,7 @@ class GalleryBlock {
 			$ulClass  = 'catf-blocks-gallery-grid';
 			$ulClass .= ! empty( $attributes['className'] ) ? ' ' . esc_attr( $attributes['className'] ) : '';
 			$ulClass .= 'masonry' == $attributes['layout'] ? ' is-style-masonry' : '';
-			$ulClass .= ' columns-' . esc_attr( $attributes['columns'] );
+			$ulClass .= ' catf-columns-' . esc_attr( $attributes['columns'] );
 
 			$html .= '<ul class="' . esc_attr( $ulClass ) . '">';
 			foreach ( $attachments as $attachment ) {

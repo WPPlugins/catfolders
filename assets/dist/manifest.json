@@ -27,10 +27,6 @@
       "SettingBanner.a86377c9.css"
     ]
   },
-  "SettingBanner.css": {
-    "file": "SettingBanner.a86377c9.css",
-    "src": "SettingBanner.css"
-  },
   "admin.css": {
     "file": "admin.cf1b6859.css",
     "src": "admin.css"
@@ -38,5 +34,9 @@
   "main.css": {
     "file": "main.86fa1b83.css",
     "src": "main.css"
+  },
+  "SettingBanner.css": {
+    "file": "SettingBanner.a86377c9.css",
+    "src": "SettingBanner.css"
   }
 }
