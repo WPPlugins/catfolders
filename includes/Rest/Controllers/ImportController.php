@@ -18,7 +18,13 @@ class ImportController {
 				'custom_db'      => 'fbv',
 				'imported'       => false,
 			),
-
+			'WF'      => array(
+				'plugin_name'    => 'Wicked Folders',
+				'author'         => 'Wicked Plugins',
+				'folder_counter' => 0,
+				'taxonomy'       => 'wf_attachment_folders',
+				'imported'       => false,
+			),
 			'EML'     => array(
 				'plugin_name'    => 'Enhanced Media Library',
 				'author'         => 'wpUXsolutions',
@@ -26,7 +32,6 @@ class ImportController {
 				'taxonomy'       => 'media_category',
 				'imported'       => false,
 			),
-
 			'MLA'     => array(
 				'plugin_name'    => 'Media Library Assistant',
 				'author'         => 'David Lingren',
@@ -97,7 +102,7 @@ class ImportController {
 
 	public function get_folder_counter( $prefix ) {
 		global $wpdb;
-		if ( in_array( $prefix, array( 'EML', 'HP', 'Folders', 'WPMF', 'MLA' ), true ) ) {
+		if ( in_array( $prefix, array( 'EML', 'HP', 'Folders', 'WPMF', 'MLA', 'WF' ), true ) ) {
 			return $wpdb->get_var( $wpdb->prepare( "SELECT COUNT(term_taxonomy_id) FROM $wpdb->term_taxonomy WHERE taxonomy = %s", $this->plugins_to_import[ $prefix ]['taxonomy'] ) );
 		}
 
@@ -212,7 +217,7 @@ class ImportController {
 		$prefix = Helpers::sanitize_array( $request->get_param( 'prefix' ) );
 
 		if ( isset( $this->plugins_to_import[ $prefix ] ) ) {
-			if ( in_array( $prefix, array( 'EML', 'HP', 'Folders', 'WPMF', 'MLA' ), true ) ) {
+			if ( in_array( $prefix, array( 'EML', 'HP', 'Folders', 'WPMF', 'MLA', 'WF' ), true ) ) {
 				$folders = $this->get_term_folders( 0, $this->plugins_to_import[ $prefix ]['taxonomy'] );
 			}
 
@@ -403,7 +408,7 @@ class ImportController {
 		$prefix = Helpers::sanitize_array( $request->get_param( 'prefix' ) );
 		if ( isset( $this->plugins_to_import[ $prefix ] ) ) {
 			$folders = get_option( $this->get_prefix_option( $prefix, 'folders_import' ), array() );
-			if ( in_array( $prefix, array( 'EML', 'HP', 'Folders', 'WPMF', 'MLA' ), true ) ) {
+			if ( in_array( $prefix, array( 'EML', 'HP', 'Folders', 'WPMF', 'MLA', 'WF' ), true ) ) {
 				$attachments_in_folder = $this->get_term_attachments( $folders, $this->plugins_to_import[ $prefix ]['taxonomy'] );
 			}
 

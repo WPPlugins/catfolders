@@ -39,7 +39,20 @@ class PageBuilders {
 		}
 	}
 
-	public function enqueueScripts() {
+	public function enqueueScripts( $enqueue_media = false, $enqueue_footer = false ) {
+		if ( $enqueue_media ) {
+			wp_enqueue_media();
+		}
+
+		if ( $enqueue_footer ) {
+			add_action(
+				'wp_footer',
+				function() {
+					$this->enqueue->enqueueAdminScripts( 'builders' );
+				}
+			);
+		}
+
 		$this->enqueue->enqueueAdminScripts( 'builders' );
 	}
 
@@ -51,7 +64,12 @@ class PageBuilders {
 
 	public function enqueueForBeaver() {
 		if ( class_exists( 'FLBuilderLoader' ) ) {
-			add_action( 'fl_before_sortable_enqueue', array( $this, 'enqueueScripts' ) );
+			add_action(
+				'fl_before_sortable_enqueue',
+				function() {
+					$this->enqueueScripts( false, true );
+				}
+			);
 		}
 	}
 
@@ -118,16 +136,13 @@ class PageBuilders {
 	}
 
 	public function enqueueForThemify() {
-		if ( defined( 'THEMIFY_VERSION' ) && class_exists( 'Themify_Builder_Model' ) ) {
-			$is_admin   = is_admin() === true && \Themify_Builder_Model::hasAccess();
-			$is_builder = \Themify_Builder_Model::is_frontend_editor_page();
-			if ( $is_admin || $is_builder ) {
-				if ( ! $is_admin ) {
-					wp_enqueue_media();
-				}
-				add_action( 'themify_body_end', array( $this, 'enqueueScripts' ) );
-			}
-		}
+		add_action(
+			'wp_ajax_tb_load_editor',
+			function() {
+				$this->enqueueScripts( true );
+			},
+			9
+		);
 	}
 
 	public function enqueueForBricksBuilder() {

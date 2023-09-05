@@ -3,7 +3,7 @@
   "apiVersion": 3,
   "name": "catfolders/image-gallery",
   "version": "0.1.0",
-  "title": "CatFolders Gallery",
+  "title": "CatFolders Image Gallery",
   "category": "media",
   "icon": "",
   "description": "Show catfolders gallery",
