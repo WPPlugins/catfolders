@@ -2,26 +2,26 @@
     "packages": [
         {
             "name": "10quality/php-data-model",
-            "version": "v1.0.2",
-            "version_normalized": "1.0.2.0",
+            "version": "v1.0.3",
+            "version_normalized": "1.0.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/10quality/php-data-model.git",
-                "reference": "45083e64b7757edf0594a94ad892d5164b773464"
+                "reference": "dea1c20d2100478bb7c929322e49f00b20c9d6d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/10quality/php-data-model/zipball/45083e64b7757edf0594a94ad892d5164b773464",
-                "reference": "45083e64b7757edf0594a94ad892d5164b773464",
+                "url": "https://api.github.com/repos/10quality/php-data-model/zipball/dea1c20d2100478bb7c929322e49f00b20c9d6d8",
+                "reference": "dea1c20d2100478bb7c929322e49f00b20c9d6d8",
                 "shasum": ""
             },
             "require": {
                 "php": ">=5.4"
             },
             "require-dev": {
-                "phpunit/phpunit": "^4.8"
+                "phpunit/phpunit": "9.*"
             },
-            "time": "2018-09-20T20:37:38+00:00",
+            "time": "2023-01-05T16:44:06+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -51,23 +51,23 @@
             ],
             "support": {
                 "issues": "https://github.com/10quality/php-data-model/issues",
-                "source": "https://github.com/10quality/php-data-model/tree/v1.0.2"
+                "source": "https://github.com/10quality/php-data-model/tree/v1.0.3"
             },
             "install-path": "../10quality/php-data-model"
         },
         {
             "name": "10quality/wp-query-builder",
-            "version": "v1.0.12",
-            "version_normalized": "1.0.12.0",
+            "version": "v1.0.13",
+            "version_normalized": "1.0.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/10quality/wp-query-builder.git",
-                "reference": "9b814bbf478d800269feb982e4063cd6a24ebef5"
+                "reference": "4fab2210761cb321313ac894ce5b64ebaefba328"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/10quality/wp-query-builder/zipball/9b814bbf478d800269feb982e4063cd6a24ebef5",
-                "reference": "9b814bbf478d800269feb982e4063cd6a24ebef5",
+                "url": "https://api.github.com/repos/10quality/wp-query-builder/zipball/4fab2210761cb321313ac894ce5b64ebaefba328",
+                "reference": "4fab2210761cb321313ac894ce5b64ebaefba328",
                 "shasum": ""
             },
             "require": {
@@ -75,9 +75,9 @@
                 "php": ">=5.4"
             },
             "require-dev": {
-                "phpunit/phpunit": "8.0.*"
+                "phpunit/phpunit": "9.*"
             },
-            "time": "2020-08-25T01:17:49+00:00",
+            "time": "2023-01-05T18:39:22+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -115,9 +115,57 @@
             ],
             "support": {
                 "issues": "https://github.com/10quality/wp-query-builder/issues",
-                "source": "https://github.com/10quality/wp-query-builder/tree/v1.0"
+                "source": "https://github.com/10quality/wp-query-builder/tree/v1.0.13"
             },
             "install-path": "../10quality/wp-query-builder"
+        },
+        {
+            "name": "enshrined/svg-sanitize",
+            "version": "0.15.4",
+            "version_normalized": "0.15.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/darylldoyle/svg-sanitizer.git",
+                "reference": "e50b83a2f1f296ca61394fe88fbfe3e896a84cf4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/darylldoyle/svg-sanitizer/zipball/e50b83a2f1f296ca61394fe88fbfe3e896a84cf4",
+                "reference": "e50b83a2f1f296ca61394fe88fbfe3e896a84cf4",
+                "shasum": ""
+            },
+            "require": {
+                "ext-dom": "*",
+                "ext-libxml": "*",
+                "php": "^7.0 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^6.5 || ^8.5"
+            },
+            "time": "2022-02-21T09:13:59+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "enshrined\\svgSanitize\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Daryll Doyle",
+                    "email": "daryll@enshrined.co.uk"
+                }
+            ],
+            "description": "An SVG sanitizer for PHP",
+            "support": {
+                "issues": "https://github.com/darylldoyle/svg-sanitizer/issues",
+                "source": "https://github.com/darylldoyle/svg-sanitizer/tree/0.15.4"
+            },
+            "install-path": "../enshrined/svg-sanitize"
         }
     ],
     "dev": true,

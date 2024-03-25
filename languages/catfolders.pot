@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: CatFolders Lite - WP Media Folders\n"
-"POT-Creation-Date: 2023-06-28 14:13+0700\n"
+"POT-Creation-Date: 2024-02-08 10:04+0700\n"
 "PO-Revision-Date: 2022-12-05 10:18+0700\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.4.2\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
 "X-Poedit-WPHeader: catfolders.php\n"
@@ -53,6 +53,10 @@ msgstr ""
 #: includes/Backend/SettingsPage.php:80 includes/I18n.php:46
 #: includes/I18n.php:53
 msgid "Settings"
+msgstr ""
+
+#: includes/Classes/Svg.php:59
+msgid "This file couldn't be uploaded."
 msgstr ""
 
 #: includes/I18n.php:25
@@ -188,7 +192,7 @@ msgstr ""
 msgid "Export Now"
 msgstr ""
 
-#: includes/I18n.php:60
+#: includes/I18n.php:60 includes/Views/Notices/html-notice-merge-folder.php:22
 msgid "Download CSV"
 msgstr ""
 
@@ -641,6 +645,14 @@ msgstr ""
 msgid "You are editing another folder! Please complete the task first!"
 msgstr ""
 
+#: includes/I18n.php:178
+msgid "Allow built-in SVG upload & sanitization"
+msgstr ""
+
+#: includes/I18n.php:179
+msgid "Failed to download CSV file. Please try again later."
+msgstr ""
+
 #: includes/Internals/Modules/MediaMeta.php:21
 msgid "File Size"
 msgstr ""
@@ -675,8 +687,8 @@ msgstr ""
 msgid "Folder doesn't exist!"
 msgstr ""
 
-#: includes/Rest/Controllers/ImportController.php:235
-#: includes/Rest/Controllers/ImportController.php:425
+#: includes/Rest/Controllers/ImportController.php:240
+#: includes/Rest/Controllers/ImportController.php:430
 msgid "Plugin does not support!"
 msgstr ""
 
@@ -690,6 +702,27 @@ msgstr ""
 
 #: includes/Views/Notices/html-notice-first-folder.php:13
 msgid "Add your first folder"
+msgstr ""
+
+#: includes/Views/Notices/html-notice-merge-folder.php:10
+msgid "Action Required: Merge your folders before March 1st, 2024"
+msgstr ""
+
+#: includes/Views/Notices/html-notice-merge-folder.php:13
+msgid ""
+"The user-based folder mode will be deprecated in the next version of "
+"CatFolders. Therefore, we strongly suggest that you disable \"User-Based "
+"Folders\" in CatFolders settings screen, and make sure to have your correct "
+"folder structure as common folders. From version 2.4.2, your user folders "
+"will be automatically merged."
+msgstr ""
+
+#: includes/Views/Notices/html-notice-merge-folder.php:18
+msgid "Learn more"
+msgstr ""
+
+#: includes/Views/Notices/html-notice-merge-folder.php:23
+msgid "Got it, but I don't use that feature"
 msgstr ""
 
 #: includes/Views/dashboard-widget.php:27

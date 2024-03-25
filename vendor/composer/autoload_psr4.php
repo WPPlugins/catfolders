@@ -6,6 +6,7 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
+    'enshrined\\svgSanitize\\' => array($vendorDir . '/enshrined/svg-sanitize/src'),
     'TenQuality\\WP\\Database\\' => array($vendorDir . '/10quality/wp-query-builder/src'),
     'TenQuality\\Data\\' => array($vendorDir . '/10quality/php-data-model/src'),
     'CatFolders\\' => array($baseDir . '/includes'),

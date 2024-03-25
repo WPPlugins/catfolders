@@ -175,6 +175,8 @@ class I18n {
 				'generate'                              => __( 'Generate', 'catfolders' ),
 				'generate_size_desc'                    => __( 'Click to generate attachment size', 'catfolders' ),
 				'editing_alert'                         => __( 'You are editing another folder! Please complete the task first!', 'catfolders' ),
+				'allow_svg_upload_sanitization'         => __( 'Allow built-in SVG upload & sanitization', 'catfolders' ),
+				'fail_download_csv'                     => __( 'Failed to download CSV file. Please try again later.', 'catfolders' ),
 			),
 		);
 	}

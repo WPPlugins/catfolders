@@ -11,6 +11,10 @@ class ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f
     );
 
     public static $prefixLengthsPsr4 = array (
+        'e' => 
+        array (
+            'enshrined\\svgSanitize\\' => 22,
+        ),
         'T' => 
         array (
             'TenQuality\\WP\\Database\\' => 23,
@@ -23,6 +27,10 @@ class ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f
     );
 
     public static $prefixDirsPsr4 = array (
+        'enshrined\\svgSanitize\\' => 
+        array (
+            0 => __DIR__ . '/..' . '/enshrined/svg-sanitize/src',
+        ),
         'TenQuality\\WP\\Database\\' => 
         array (
             0 => __DIR__ . '/..' . '/10quality/wp-query-builder/src',

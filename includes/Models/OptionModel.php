@@ -7,6 +7,7 @@ class OptionModel {
 
 	private static $defaults = array(
 		'userrestriction' => '', // can't use userRestriction due to sanitize_key func
+		'allowsvgupload'  => '',
 	);
 
 	public static function update_option( $values = array() ) {

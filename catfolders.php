@@ -3,7 +3,7 @@
  * Plugin Name: CatFolders Lite - WP Media Folders
  * Plugin URI: https://wpmediafolders.com/
  * Description: Organize and manage your files with WordPress media library folders. Unlimitedly fast, flexible, and professional.
- * Version: 2.3.1
+ * Version: 2.3.2
  * Author: CatFolders
  * Author URI: https://wpmediafolders.com/
  * Text Domain: catfolders
@@ -55,7 +55,7 @@ if ( ! defined( 'CATF_PREFIX' ) ) {
 }
 
 if ( ! defined( 'CATF_VERSION' ) ) {
-	define( 'CATF_VERSION', '2.3.1' );
+	define( 'CATF_VERSION', '2.3.2' );
 }
 
 if ( ! defined( 'CATF_PLUGIN_FILE' ) ) {
@@ -96,6 +96,7 @@ if ( file_exists( dirname( __FILE__ ) . '/vendor/autoload.php' ) ) {
 
 if ( ! function_exists( 'CatFolders\\init' ) ) {
 	function init() {
+		new \CatFolders\Classes\Svg();
 		new \CatFolders\Core\Initialize();
 	}
 }

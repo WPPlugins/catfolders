@@ -3,8 +3,8 @@ Contributors: CatFolders
 Donate link: https://wpmediafolders.com/ 
 Tags: folders, media library, media folder, wordpress media library folders, wp media folders
 Requires at least: 5.2
-Tested up to: 6.3
-Stable tag: 2.3.1
+Tested up to: 6.4.3
+Stable tag: 2.3.2
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -117,6 +117,10 @@ Yes, please go to **Settings**, open **Startup folder**, select **Previous folde
 = Can any users create and make changes to the folders? =
 It is under the admin's control. As an administrator, you can choose to have private folder structure for each user. Which means a user can view/edit those folders created by themselves, and cannot view/edit those folders created by other users.
 
+= I created all the folders and put all the images in the right place, then realised this view is only available to me. When I turn User-based folders OFF, the folders disappear, even for me. Is there a way to make the folders I created with User-based folders on, to be available to everyone?
+Hi, as an admin user, you can merge your user-based folders into "common folders". Here are the steps: [Exporting the CSV](https://wpmediafolders.com/docs/settings/backup-restore-folders/), changing the user number at the "created_by" column to zero, and uploading it again makes the folders available to everyone.
+
+
 = Do you offer lifetime license in the Pro version? =
 Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with lifetime licenses for single website or unlimited websites. It is loved by many freelancers and WordPress agencies.
 
@@ -127,6 +131,10 @@ Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with
 4. Filter media files in your library from the page/post/product editor
 
 == Changelog ==
+
+= Feb 9, 2024 – Version 2.3.2 =
+- Added: New translation text
+- Improved: Display folder merge notice (because user-folder mode will be sunset soon)
 
 = Sep 5, 2023 – Version 2.3.1 =
 - Fixed: Missing .css asset
