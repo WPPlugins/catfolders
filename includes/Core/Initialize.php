@@ -14,7 +14,7 @@ class Initialize {
 		\CatFolders\Backend\Enqueue::instance();
 
 		new \CatFolders\Internals\WPMedia();
-		new \CatFolders\Internals\Users\FolderUser();
+		\CatFolders\Internals\Users\FolderUser::instance();
 
 		new \CatFolders\Integrations\Init();
 		new \CatFolders\Rest\Init();

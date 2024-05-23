@@ -3,7 +3,7 @@
         'name' => 'catfolders/dennis',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '27dca3c035b721381654f563d67e48f885535584',
+        'reference' => '7c6a83f38222d2d5766092a561e5dbd0fc4cdf33',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -31,7 +31,7 @@
         'catfolders/dennis' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '27dca3c035b721381654f563d67e48f885535584',
+            'reference' => '7c6a83f38222d2d5766092a561e5dbd0fc4cdf33',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

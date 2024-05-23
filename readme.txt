@@ -4,7 +4,7 @@ Donate link: https://wpmediafolders.com/
 Tags: folders, media library, media folder, wordpress media library folders, wp media folders
 Requires at least: 5.2
 Tested up to: 6.4.3
-Stable tag: 2.3.2
+Stable tag: 2.4.4
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -15,9 +15,11 @@ Organize and manage your files with WordPress media folders. Fast, flexible, and
 
 Categorize media files better and faster with WP Media Folders - CatFolders.
 
-CatFolders creates folders in WordPress media library using the latest technology and minimum loading elements. It delivers a media file manager with the fastest performance possible.
+**CatFolders** creates folders in WordPress media library using the latest technology and minimum loading elements. It delivers a media file manager with the fastest performance possible.
 
-[DOCUMENTATION](https://wpmediafolders.com/documentation/) | [**GO PRO**](https://wpmediafolders.com/documentation/)
+What sets it apart from other media library plugins is **SPEED**! Just install the free version, create **a hundred folders**, and see it for yourself ;)
+
+[DOCUMENTATION](https://wpmediafolders.com/documentation/) | [**GO PRO**](https://wpmediafolders.com/documentation/) 🚀
 
 [youtube https://youtu.be/Jsc--w6ZtWs]
 
@@ -49,14 +51,17 @@ CatFolders enhances **Media** > **Assistant** admin submenu and supports the `[m
 **Drag and drop multiple files**
 You can bulk select and drag & drop many files at once to put them in a destination folder. Folders can be bulk selected as well.
 
+**SVG support**
+Simply enable uploading SVG and other vector file types with sanitization included!
+
 **Remember recently opened folder**
 CatFolders comes with a variety of options to decide which folder to be opened on your first visit. You can choose to get back to your **most recent folder**, or always back to a specific folder, such as "Uncategorized" or "All files."
 
 **Collapsible folder sidebar**
-The sidebar reserved for the folder tree can be collapsed so that you can have the full screen view of WP media library when needed.
+The sidebar reserved for the folder tree can be collapsed so that you can have the full-screen view of the WP media library when needed.
 
 **Upload files to a specific folder**
-Enhanced media library uploader allows you to choose a folder first, and then upload multiple files from your computer to that folder.
+The enhanced **media library uploader** allows you to choose a folder first and then upload multiple files from your computer to that folder. You can also **bulk-upload many folders** from your storage to WordPress media library in a single drag-and-drop.
 
 **Works with Grid & List view**
 All files in a selected folder are sortable in **list mode**, which means you can easily sort your file list by file name, author, date, and custom post type where they are uploaded to.
@@ -93,9 +98,11 @@ Not every theme and plugin has the same way of building, we work hard to deliver
 
 == 👋 WHY USE CATFOLDERS? ==
 
-A typical WordPress media library looks like a cluster of thousands of multimedia files. They are placed in year & month order and it can be really hard for you to find a specific image in a published page/post. 
+A typical WordPress media library looks like a cluster of thousands of multimedia files. They are placed in year and month folderized order, and it can be really hard to find a specific image in a published page or post. 
 
-With WP Media Folders - CatFolders, you can categorize existing attachments & new uploads in a drag-and-drop user interface.
+With WP Media Folders—CatFolders, you can categorize existing attachments and new uploads using a drag-and-drop user interface.
+
+Learn more on how to [optimize media management for your funnel website](https://getwpfunnels.com/media-management-tips/).
 
 == Installation ==
 1. Download the plugin from wordpress.org
@@ -131,6 +138,11 @@ Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with
 4. Filter media files in your library from the page/post/product editor
 
 == Changelog ==
+
+= Mar 25, 2024 – Version 2.4.4 =
+- Updated: Remove user-based folder mode
+- Updated: Force to merge user folders ([View announcement post](https://wordpress.org/support/topic/user-based-folder-view/)) – Applied to those sites with user-based folder view enabled
+- Improved: "Folder for post types" settings
 
 = Feb 9, 2024 – Version 2.3.2 =
 - Added: New translation text

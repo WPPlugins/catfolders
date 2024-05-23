@@ -270,29 +270,13 @@ class FolderController extends Base {
 		$counters = $this->get_inside_folder_detail( $folderId );
 
 		if ( ! empty( $folder ) ) {
-			$createdBy         = $folder->attributes['created_by'];
-			$user              = get_userdata( $createdBy );
-			$user_display_name = '';
-
-			if ( '0' === $createdBy ) {
-				$user_display_name = __( 'All Accounts', 'catfolders' );
-			} else {
-				if ( empty( $user ) ) {
-					return new \WP_Error( '400', __( 'Invalid user request!', 'catfolders' ) );
-				}
-				$user_display_name = $user->data->display_name;
-			}
-
-			$userAvatarUrl = get_avatar_url( $createdBy );
-			$postTypeName  = get_post_type_object( $folder->attributes['type'] )->labels->singular_name;
+			$postTypeName = get_post_type_object( $folder->attributes['type'] )->labels->singular_name;
 
 			$result = array(
-				'user_avatar_url'   => $userAvatarUrl,
-				'user_display_name' => $user_display_name,
-				'type_name'         => $postTypeName,
-				'folder_name'       => $folder->attributes['title'],
-				'total_children'    => $counters['totalChildren'],
-				'total_items'       => $counters['totalItems'],
+				'type_name'      => $postTypeName,
+				'folder_name'    => $folder->attributes['title'],
+				'total_children' => $counters['totalChildren'],
+				'total_items'    => $counters['totalItems'],
 			);
 			return new \WP_REST_Response( $result );
 		}

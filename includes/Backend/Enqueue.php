@@ -7,6 +7,7 @@ use CatFolders\Classes\Vite;
 use CatFolders\I18n;
 use CatFolders\Traits\Singleton;
 use CatFolders\Classes\Helpers;
+use CatFolders\Internals\Users\FolderUser;
 class Enqueue extends Base {
 	use Singleton;
 
@@ -64,6 +65,7 @@ class Enqueue extends Base {
 				'pluginUrl'   => CATF_PLUGIN_URL,
 				'i18n'        => apply_filters( 'catf_i18n', I18n::getTranslation() ),
 				'adminUrl'    => get_admin_url(),
+				'restrictedFolders' => FolderUser::instance()->needMerge,
 			)
 		);
 	}

@@ -1,10 +1,8 @@
 <?php
-use CatFolders\Models\OptionModel;
 use CatFolders\Models\FolderModel;
 
 defined( 'ABSPATH' ) || exit;
 
-$option                  = OptionModel::get_option();
 $totalAttachment         = intval( FolderModel::get_all_counter() );
 $assignAttachmentCounter = FolderModel::get_folders_counter();
 $countFolder             = FolderModel::getFolderCount();
@@ -24,17 +22,11 @@ if ( ! is_null( $assignAttachmentCounter ) ) {
 
 $percent = $totalAttachment > 0 ? round( $totalAssignedAttachment / $totalAttachment * 100 ) : 0;
 
-$folderMode = ( '1' === $option['userrestriction'] ) ? __( 'Personal Folders', 'catfolders' ) : __( 'Common Folders', 'catfolders' );
-
 ?>
 
 <div class="catf-overview-body">
 	<table class="catf-overview-table">
 		<tbody>
-			<tr>
-				<td><?php echo esc_html_e( 'Folder mode', 'catfolders' ); ?></td>
-				<td><?php echo esc_html( $folderMode ); ?></td>
-			</tr>
 			<tr>
 				<td><?php echo esc_html_e( 'Your folders', 'catfolders' ); ?></td>
 				<td><?php echo esc_html( $countFolder ); ?></td>

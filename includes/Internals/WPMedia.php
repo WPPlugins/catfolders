@@ -26,6 +26,8 @@ class WPMedia extends Base {
 		add_action( 'add_attachment', array( $this, 'addAttachment' ) );
 		add_action( 'delete_attachment', array( $this, 'deleteAttachment' ) );
 		add_action( 'pre-upload-ui', array( $this, 'preUploadUi' ) );
+
+		add_filter( 'rest_prepare_attachment', array( $this, 'restPrepareAttachment' ), 10, 3);
 	}
 
 	public function ajaxQueryAttachmentsArgs( $query ) {
@@ -150,5 +152,12 @@ class WPMedia extends Base {
 
 	public function deleteAttachment( $post_id ) {
 		FolderModel::unset_attachment( $post_id );
+	}
+	public function restPrepareAttachment( $response, $post, $request ) {
+		if( is_object( $response ) && isset( $response->data ) && is_array( $response->data ) ) {
+			$catfolder_id = FolderModel::getFolderFromPostId( $response->data['id'] );
+			$response->data['catfolder_id'] = ! is_null( $catfolder_id ) ? (int)$catfolder_id : null;
+		}
+		return $response;
 	}
 }

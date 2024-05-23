@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: CatFolders Lite - WP Media Folders\n"
-"POT-Creation-Date: 2024-02-08 10:04+0700\n"
+"POT-Creation-Date: 2024-03-20 15:58+0700\n"
 "PO-Revision-Date: 2022-12-05 10:18+0700\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -46,7 +46,7 @@ msgid "Docs"
 msgstr ""
 
 #: includes/Backend/SettingsPage.php:62 includes/I18n.php:132
-#: includes/Views/dashboard-widget.php:63
+#: includes/Views/dashboard-widget.php:55
 msgid "Support"
 msgstr ""
 
@@ -76,7 +76,7 @@ msgid "All Files"
 msgstr ""
 
 #: includes/I18n.php:29 includes/Integrations/MediaLibraryAssistant.php:49
-#: includes/Internals/WPMedia.php:118
+#: includes/Internals/WPMedia.php:120
 msgid "Uncategorized"
 msgstr ""
 
@@ -192,7 +192,7 @@ msgstr ""
 msgid "Export Now"
 msgstr ""
 
-#: includes/I18n.php:60 includes/Views/Notices/html-notice-merge-folder.php:22
+#: includes/I18n.php:60
 msgid "Download CSV"
 msgstr ""
 
@@ -299,7 +299,7 @@ msgid "Uploaded"
 msgstr ""
 
 #: includes/I18n.php:86 includes/Integrations/MediaLibraryAssistant.php:45
-#: includes/Internals/WPMedia.php:114
+#: includes/Internals/WPMedia.php:116
 msgid "All Folders"
 msgstr ""
 
@@ -384,7 +384,7 @@ msgstr ""
 msgid "Get CatFolders"
 msgstr ""
 
-#: includes/I18n.php:106 includes/Views/dashboard-widget.php:65
+#: includes/I18n.php:106 includes/Views/dashboard-widget.php:57
 msgid "Go Pro"
 msgstr ""
 
@@ -506,13 +506,12 @@ msgid ""
 "structure."
 msgstr ""
 
-#: includes/I18n.php:137 includes/I18n.php:164
-msgid "Folder Permissions"
+#: includes/I18n.php:137
+msgid "Media Folder Permissions"
 msgstr ""
 
-#: includes/I18n.php:138 includes/I18n.php:165
-msgid ""
-"Assign permissions to each user role based on the selected folder mode."
+#: includes/I18n.php:138
+msgid "Allow user roles to manage media folders"
 msgstr ""
 
 #: includes/I18n.php:139
@@ -597,59 +596,59 @@ msgstr ""
 msgid "to make it work even better for you"
 msgstr ""
 
-#: includes/I18n.php:166
+#: includes/I18n.php:164
 msgid "Gallery Setting"
 msgstr ""
 
-#: includes/I18n.php:167
+#: includes/I18n.php:165
 msgid "Layout Display"
 msgstr ""
 
-#: includes/I18n.php:168
+#: includes/I18n.php:166
 msgid "Columns"
 msgstr ""
 
-#: includes/I18n.php:169
+#: includes/I18n.php:167
 msgid "Display Caption"
 msgstr ""
 
-#: includes/I18n.php:170
+#: includes/I18n.php:168
 msgid "Please choose folder in the block settings."
 msgstr ""
 
-#: includes/I18n.php:171
+#: includes/I18n.php:169
 msgid "This folder has no images, please choose another one."
 msgstr ""
 
-#: includes/I18n.php:172
+#: includes/I18n.php:170
 msgid "Oops, you don't have any folder."
 msgstr ""
 
-#: includes/I18n.php:173
+#: includes/I18n.php:171
 msgid "Create your first folder"
 msgstr ""
 
-#: includes/I18n.php:174
+#: includes/I18n.php:172
 msgid "Attachment Size"
 msgstr ""
 
-#: includes/I18n.php:175
+#: includes/I18n.php:173
 msgid "Generate"
 msgstr ""
 
-#: includes/I18n.php:176
+#: includes/I18n.php:174
 msgid "Click to generate attachment size"
 msgstr ""
 
-#: includes/I18n.php:177
+#: includes/I18n.php:175
 msgid "You are editing another folder! Please complete the task first!"
 msgstr ""
 
-#: includes/I18n.php:178
+#: includes/I18n.php:176
 msgid "Allow built-in SVG upload & sanitization"
 msgstr ""
 
-#: includes/I18n.php:179
+#: includes/I18n.php:177
 msgid "Failed to download CSV file. Please try again later."
 msgstr ""
 
@@ -657,7 +656,7 @@ msgstr ""
 msgid "File Size"
 msgstr ""
 
-#: includes/Internals/WPMedia.php:50
+#: includes/Internals/WPMedia.php:52
 msgid "Choose folder: "
 msgstr ""
 
@@ -675,15 +674,7 @@ msgstr ""
 msgid "Something is wrong! Please try again"
 msgstr ""
 
-#: includes/Rest/Controllers/FolderController.php:278
-msgid "All Accounts"
-msgstr ""
-
-#: includes/Rest/Controllers/FolderController.php:281
-msgid "Invalid user request!"
-msgstr ""
-
-#: includes/Rest/Controllers/FolderController.php:299
+#: includes/Rest/Controllers/FolderController.php:283
 msgid "Folder doesn't exist!"
 msgstr ""
 
@@ -704,56 +695,23 @@ msgstr ""
 msgid "Add your first folder"
 msgstr ""
 
-#: includes/Views/Notices/html-notice-merge-folder.php:10
-msgid "Action Required: Merge your folders before March 1st, 2024"
-msgstr ""
-
-#: includes/Views/Notices/html-notice-merge-folder.php:13
-msgid ""
-"The user-based folder mode will be deprecated in the next version of "
-"CatFolders. Therefore, we strongly suggest that you disable \"User-Based "
-"Folders\" in CatFolders settings screen, and make sure to have your correct "
-"folder structure as common folders. From version 2.4.2, your user folders "
-"will be automatically merged."
-msgstr ""
-
-#: includes/Views/Notices/html-notice-merge-folder.php:18
-msgid "Learn more"
-msgstr ""
-
-#: includes/Views/Notices/html-notice-merge-folder.php:23
-msgid "Got it, but I don't use that feature"
-msgstr ""
-
-#: includes/Views/dashboard-widget.php:27
-msgid "Personal Folders"
-msgstr ""
-
-#: includes/Views/dashboard-widget.php:27
-msgid "Common Folders"
-msgstr ""
-
-#: includes/Views/dashboard-widget.php:35
-msgid "Folder mode"
-msgstr ""
-
-#: includes/Views/dashboard-widget.php:39
+#: includes/Views/dashboard-widget.php:31
 msgid "Your folders"
 msgstr ""
 
-#: includes/Views/dashboard-widget.php:43
+#: includes/Views/dashboard-widget.php:35
 msgid "All files"
 msgstr ""
 
-#: includes/Views/dashboard-widget.php:47
+#: includes/Views/dashboard-widget.php:39
 msgid "Organized"
 msgstr ""
 
-#: includes/Views/dashboard-widget.php:58
+#: includes/Views/dashboard-widget.php:50
 msgid "Get Organized"
 msgstr ""
 
-#: includes/Views/dashboard-widget.php:61
+#: includes/Views/dashboard-widget.php:53
 msgid "Changelog"
 msgstr ""
 

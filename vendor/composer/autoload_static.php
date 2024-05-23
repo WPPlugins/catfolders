@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f
+class ComposerStaticInit10d6dbf45d68d913a1e269e5d5df75f4
 {
     public static $files = array (
         '11298418fac2d36d6d38c7c3efc5b206' => __DIR__ . '/..' . '/10quality/wp-query-builder/src/Lib/functions.php',
@@ -52,9 +52,9 @@ class ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit9e357d06f21646ac166ce7f6fa200e0f::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit10d6dbf45d68d913a1e269e5d5df75f4::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit10d6dbf45d68d913a1e269e5d5df75f4::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit10d6dbf45d68d913a1e269e5d5df75f4::$classMap;
 
         }, null, ClassLoader::class);
     }

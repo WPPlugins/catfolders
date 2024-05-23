@@ -28,6 +28,7 @@ class PageBuilders {
 			'Themify',
 			'BricksBuilder',
 			'Avada',
+			'ZionBuilder',
 		);
 	}
 
@@ -156,6 +157,16 @@ class PageBuilders {
 	public function enqueueForAvada() {
 		if ( ! class_exists( 'Fusion_Builder_Front' ) && defined( 'AVADA_VERSION' ) ) {
 			add_action( 'fusion_enqueue_live_scripts', array( $this, 'enqueueScripts' ) );
+		}
+	}
+
+	public function enqueueForZionBuilder() {
+		if ( class_exists( 'ZionBuilder\Plugin' ) ) {
+			add_action( 'zionbuilder/editor/before_scripts', array( $this, 'enqueueScripts' ) );
+		}
+
+		if ( function_exists( 'znb_kallyas_integration' ) ) {
+			add_action( 'znpb_editor_after_load_scripts', array( $this, 'enqueueScripts' ) );
 		}
 	}
 }
