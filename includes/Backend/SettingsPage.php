@@ -49,6 +49,7 @@ class SettingsPage extends Base {
 				array(
 					'pluginsToImport' => ( new ImportController() )->detect_import(),
 					'globalSettings'  => $this->settings,
+					'apiKey'          => get_option( 'catf_rest_api_key', '' ),
 				)
 			);
 		}

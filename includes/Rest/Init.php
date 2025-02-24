@@ -14,6 +14,7 @@ class Init {
 			'SettingController',
 			'BlockController',
 			'MetaController',
+			'PublicAPIController',
 		);
 
 		foreach ( $controllers as $controller ) {

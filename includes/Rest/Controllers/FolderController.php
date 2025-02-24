@@ -176,9 +176,7 @@ class FolderController extends Base {
 	public function new_folder( \WP_REST_Request $request ) {
 		$title  = Helpers::sanitize_array( $request->get_param( 'title' ) );
 		$parent = \intval( $request->get_param( 'parent' ) );
-
-		//TODO type must be 'attachment' for default
-		$type = Helpers::sanitize_array( $request->get_param( 'type' ) );
+		$type   = Helpers::sanitize_array( $request->get_param( 'type' ) ) ?? 'attachment';
 
 		if ( '' === trim( $title ) || '' === $parent ) {
 			return new \WP_Error( 500, __( 'Validation failed', 'catfolders' ) );

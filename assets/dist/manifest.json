@@ -1,42 +1,42 @@
 {
   "admin.tsx": {
-    "file": "admin.04abe231.js",
+    "file": "admin.7e1ab08e.js",
     "src": "admin.tsx",
     "isEntry": true,
     "imports": [
-      "_SettingBanner.a5d69acc.js"
+      "_SettingBanner.2c6b34bd.js"
     ],
     "css": [
-      "admin.fa68e15f.css"
+      "admin.3c2b053e.css"
     ]
   },
   "main.tsx": {
-    "file": "main.1da5b0da.js",
+    "file": "main.bb1ed1b3.js",
     "src": "main.tsx",
     "isEntry": true,
     "imports": [
-      "_SettingBanner.a5d69acc.js"
+      "_SettingBanner.2c6b34bd.js"
     ],
     "css": [
-      "main.94c18981.css"
+      "main.f6d60f8a.css"
     ]
   },
-  "_SettingBanner.a5d69acc.js": {
-    "file": "SettingBanner.a5d69acc.js",
+  "_SettingBanner.2c6b34bd.js": {
+    "file": "SettingBanner.2c6b34bd.js",
     "css": [
-      "SettingBanner.3749fcf3.css"
+      "SettingBanner.4b8082a1.css"
     ]
   },
   "SettingBanner.css": {
-    "file": "SettingBanner.3749fcf3.css",
+    "file": "SettingBanner.4b8082a1.css",
     "src": "SettingBanner.css"
   },
   "admin.css": {
-    "file": "admin.fa68e15f.css",
+    "file": "admin.3c2b053e.css",
     "src": "admin.css"
   },
   "main.css": {
-    "file": "main.94c18981.css",
+    "file": "main.f6d60f8a.css",
     "src": "main.css"
   }
 }
