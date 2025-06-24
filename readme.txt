@@ -1,10 +1,10 @@
-=== CatFolders - WP Media Folders ===
+=== CatFolders - Tame Your WordPress Media Library by Category ===
 Contributors: CatFolders
 Donate link: https://wpmediafolders.com/ 
 Tags: folders, media library, folder, media folder, gallery
 Requires at least: 5.2
 Tested up to: 6.8
-Stable tag: 2.4.8
+Stable tag: 2.4.9
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -19,10 +19,10 @@ Categorize media files better and faster with WP Media Folders - CatFolders.
 
 What sets it apart from other media library plugins is **SPEED**! Just install the free version, create **a hundred folders**, and see it for yourself ;)
 
-[DOCUMENTATION](https://wpmediafolders.com/documentation/) | [**CATFOLDERS PRO**](https://wpmediafolders.com/) 🚀
+🔗 [Documentation](https://wpmediafolders.com/documentation/) | [**CatFolders Pro**](https://wpmediafolders.com/) 🚀
 
-[youtube https://youtu.be/Jsc--w6ZtWs]
-
+🗂️ Ready to take your document management to a whole new _level_, literally?
+✨ Explore the [CatFolders Document Gallery plugin](https://wordpress.org/plugins/catfolders-document-gallery/) – now integrated with the power of **multi-level folders**!
 
 ==⚡️ FEATURES ==
 After installing and activating **WP Media Folders**, you will have an integrated folder tree right inside the WordPress media library.
@@ -70,6 +70,8 @@ In **grid mode**, CatFolders works great both in the media library and the page/
 
 **API for developers**
 REST APIs allow external plugins to perform specific actions, such as getting folder structure or triggering automated tasks.
+
+[youtube https://youtu.be/Jsc--w6ZtWs]
 
 == 😻 WHAT'S THERE IN WP MEDIA FOLDERS PRO? ==
 
@@ -138,14 +140,21 @@ Hi, as an admin user, you can merge your user-based folders into "common folders
 Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with lifetime licenses for a single website or unlimited websites. Many freelancers and WordPress agencies love it!
 
 == Screenshots ==
-1. WordPress media library folders list by CatFolders
-2. Bulk select and drag-and-drop to organize multiple files into a WP media folder
-3. One click to import folders from other WordPress file manager plugins
-4. Filter media files in your library from the page/post/product editor
-5. CatFolders' built-in image gallery options in Gutenberg
-6. Display image gallery from a selected folder
+1. Quickly search folder names in the Upload and Insert Media modal
+2. Organize your media library into folders, ideal for eCommerce sites
+3. Bulk select and drag & drop files into WP media folders with ease
+4. Import folders from other WordPress file manager plugins in one click
+5. Browse files in Elementor easily with the folder-based media list
+6. CatFolders Free version supports unlimited top-level folders
+7. Customizable image gallery block built for Gutenberg
+8. Display dynamic image galleries from selected folders beautifully
 
 == Changelog ==
+
+= May 29, 2025 - Version 2.4.9 =
+- Added: Folder browser in popup
+- Added: Instant folder name search function in "Select or Upload Media" modal
+- Improved: User experience
 
 = Feb 24, 2025 - Version 2.4.8 =
 - Added: File location
