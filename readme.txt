@@ -4,7 +4,7 @@ Donate link: https://wpmediafolders.com/
 Tags: folders, media library, folder, media folder, gallery
 Requires at least: 5.2
 Tested up to: 6.8
-Stable tag: 2.4.9
+Stable tag: 2.5.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -150,6 +150,12 @@ Yes, [CatFolders - WP Media Folders Pro](https://wpmediafolders.com/) comes with
 8. Display dynamic image galleries from selected folders beautifully
 
 == Changelog ==
+
+= Jun 24, 2025 - Version 2.5.0 =
+- New: Add thumbnail link
+- Added: Download folder as ZIP (Pro version)
+- Added: Sort folder name by default (Pro version)
+- Fixed: Issue with DiviBuilder
 
 = May 29, 2025 - Version 2.4.9 =
 - Added: Folder browser in popup
