@@ -3,8 +3,8 @@ Contributors: CatFolders
 Donate link: https://wpmediafolders.com/ 
 Tags: folders, media library, folder, media folder, gallery
 Requires at least: 5.2
-Tested up to: 6.9
-Stable tag: 2.5.4
+Tested up to: 7.0
+Stable tag: 2.5.5
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -171,6 +171,12 @@ Yes, the folder structure is site-wide and available to all users with appropria
 8. Display dynamic image galleries from selected folders beautifully
 
 == Changelog ==
+
+= May 19, 2026 - Version 2.5.5 =
+- Added: "Move" cursor to post type and media list mode
+- Fixed: Page reloading issue when user saves the settings in media library
+- Fixed: CSS issue with WP 7.0
+- Fixed: Duplicated "Rename" context menu option in Pro version
 
 = Jan 8, 2026 - Version 2.5.4 =
 - Improved: Security
